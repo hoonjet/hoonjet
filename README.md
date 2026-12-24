@@ -2,6 +2,7 @@
 Thermal-fluid and CFD engineer working on simulation, liquid cooling, and engineering automation.
 
 **Bio**
+
 My interests include heat transfer, thermal management, 1D/3D system modeling, and experimental validation. I use Python and engineering simulation tools to make analysis workflows more useful and reproducible.
 This GitHub contains examples and learning materials related to CFD automation, numerical modeling, and physics-informed methods.
 
